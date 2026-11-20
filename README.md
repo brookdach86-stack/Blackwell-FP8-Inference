@@ -8,6 +8,8 @@
 
 # Blackwell FP8 Inference
 
+![architecture](figures/fig0_architecture.png)
+
 不用vLLM、不用TensorRT-LLM，从零搭了一个推理引擎雏形：FP8量化 + PagedAttention + Tensor Parallel。Triton + PyTorch distributed，Windows上用gloo backend绕过NCCL限制，自己写multiprocessing launcher。
 
 **核心设计**——per-page+per-head的scale粒度：
@@ -35,6 +37,10 @@
 | `launch_dist_ops.py` / `launch_tp.py` | multiprocessing写的多GPU launcher（绕过Windows上torchrun的libuv打包bug） |
 
 ## 精度验证
+
+![fig1](figures/fig1_quant_accuracy.png)
+
+![fig2](figures/fig2_validation.png)
 
 | 测试 | 结果 |
 | ------ | -------- |
