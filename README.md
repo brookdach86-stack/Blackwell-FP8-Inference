@@ -8,7 +8,7 @@
 
 # Blackwell FP8 Inference
 
-![architecture](figures/fig0_architecture.png)
+![architecture](https://ghfast.top/https://raw.githubusercontent.com/brookdach86-stack/Blackwell-FP8-Inference/master/figures/fig0_architecture.png)
 
 不用vLLM、不用TensorRT-LLM，从零搭了一个推理引擎雏形：FP8量化 + PagedAttention + Tensor Parallel。Triton + PyTorch distributed，Windows上用gloo backend绕过NCCL限制，自己写multiprocessing launcher。
 
@@ -38,9 +38,9 @@
 
 ## 精度验证
 
-![fig1](figures/fig1_quant_accuracy.png)
+![fig1](https://ghfast.top/https://raw.githubusercontent.com/brookdach86-stack/Blackwell-FP8-Inference/master/figures/fig1_quant_accuracy.png)
 
-![fig2](figures/fig2_validation.png)
+![fig2](https://ghfast.top/https://raw.githubusercontent.com/brookdach86-stack/Blackwell-FP8-Inference/master/figures/fig2_validation.png)
 
 | 测试 | 结果 |
 | ------ | -------- |
